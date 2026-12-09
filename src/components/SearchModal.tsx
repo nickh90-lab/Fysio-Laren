@@ -426,7 +426,7 @@ export const searchableItems: SearchItem[] = [
         title: "Afspraak maken (Directe Toegankelijkheid)",
         description: "Plan direct online uw afspraak of neem contact op. Geen verwijsbrief van de huisarts nodig.",
         category: "Praktisch",
-        href: "https://fysio-laren.uwpraktijkonline.nl",
+        href: "https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments",
         keywords: ["afspraak maken", "afspraak plannen", "afspraak", "intake", "online agenda", "directe toegankelijkheid", "zonder verwijzing", "verwijzing", "verwijsbrief", "huisarts", "aanmelden"]
     },
     {
@@ -915,7 +915,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                                         <Phone size={14} /> Neem contact op
                                     </Link>
                                     <a
-                                        href="https://fysio-laren.uwpraktijkonline.nl"
+                                        href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         onClick={onClose}

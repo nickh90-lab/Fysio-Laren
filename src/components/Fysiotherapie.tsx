@@ -461,7 +461,7 @@ export default function Fysiotherapie() {
                 <h2 className="text-3xl font-bold text-foreground mb-6">Samen werken aan uw gezondheid</h2>
                 <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full">
                     <a
-                        href="https://fysio-laren.uwpraktijkonline.nl"
+                        href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-blue-accent text-white rounded-full py-4 px-8 font-bold flex items-center justify-center gap-2 group hover:scale-105 transition-transform w-full sm:w-auto shadow-md cursor-pointer"

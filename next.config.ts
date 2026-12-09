@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/afspraak-maken',
-        destination: 'https://fysio-laren.uwpraktijkonline.nl',
+        destination: 'https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments',
         permanent: false,
       },
       {

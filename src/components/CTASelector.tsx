@@ -23,7 +23,7 @@ export default function CTASelector() {
 
                             <div className="flex flex-col gap-4 relative z-10">
                                 <a 
-                                    href="https://fysio-laren.uwpraktijkonline.nl" 
+                                    href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments" 
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center justify-between w-full bg-blue-accent text-white px-8 py-5 rounded-full hover:bg-blue-accent/90 transition-all shadow-md group/btn"

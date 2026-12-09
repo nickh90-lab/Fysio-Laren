@@ -260,7 +260,7 @@ export function HeaderBase({ variant }: { variant: 'light' | 'dark' | 'blue' }) 
 
                     {/* Afspraak Maken CTA - Solid Blue / Solid White */}
                     <a 
-                        href="https://fysio-laren.uwpraktijkonline.nl" 
+                        href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments" 
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={closeMenu} 
@@ -584,7 +584,7 @@ export function HeaderBase({ variant }: { variant: 'light' | 'dark' | 'blue' }) 
                             {/* Actieknoppen onderaan */}
                             <div className="pt-4 mt-2 border-t border-black/5 space-y-2.5">
                                 <a
-                                    href="https://fysio-laren.uwpraktijkonline.nl"
+                                    href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={closeMenu}

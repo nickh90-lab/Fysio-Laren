@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 export default function AfspraakMakenPage() {
     useEffect(() => {
-        window.location.replace("https://fysio-laren.uwpraktijkonline.nl");
+        window.location.replace("https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments");
     }, []);
 
     return (
@@ -18,7 +18,7 @@ export default function AfspraakMakenPage() {
                     U wordt automatisch doorgestuurd naar onze beveiligde planmodule.
                 </p>
                 <a 
-                    href="https://fysio-laren.uwpraktijkonline.nl"
+                    href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                     className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-blue-accent text-white font-semibold text-xs hover:bg-blue-accent/90 transition-all shadow-xs"
                 >
                     Klik hier als u niet automatisch wordt doorgestuurd

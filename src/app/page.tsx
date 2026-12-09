@@ -38,7 +38,7 @@ export default function Home() {
                 Wij zijn een gespecialiseerde fysiotherapiepraktijk. Onze therapeuten bieden persoonlijke en doelgerichte behandelingen om u zo snel mogelijk weer in beweging te krijgen.
               </p>
               <a 
-                href="https://fysio-laren.uwpraktijkonline.nl" 
+                href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center text-white bg-blue-accent font-bold hover:bg-blue-accent/90 transition-all mt-auto w-fit px-8 py-4 rounded-full shadow-xl hover:scale-105 border border-foreground/5 md:text-lg"

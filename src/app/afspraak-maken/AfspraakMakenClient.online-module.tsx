@@ -21,7 +21,7 @@ import {
  * Zodra de online planmodule officieel actief mag worden gezet, kan deze component weer direct
  * worden geactiveerd in `src/app/afspraak-maken/page.tsx`.
  */
-const BOOKING_URL = "https://fysio-laren.uwpraktijkonline.nl";
+const BOOKING_URL = "https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments";
 
 export default function AfspraakMakenOnlineModule() {
     return (

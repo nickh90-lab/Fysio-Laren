@@ -461,7 +461,7 @@ function BehandelingenContent() {
                                         </div>
                                         <div className="pt-3 border-t border-foreground/8 flex flex-col sm:flex-row gap-2.5">
                                             <a
-                                                href="https://fysio-laren.uwpraktijkonline.nl"
+                                                href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-blue-accent text-white font-semibold text-xs sm:text-sm shadow-xs hover:bg-blue-accent/90 transition-all cursor-pointer"
@@ -492,7 +492,7 @@ function BehandelingenContent() {
                 </p>
                 <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full">
                     <a
-                        href="https://fysio-laren.uwpraktijkonline.nl"
+                        href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-blue-accent text-white rounded-full py-4 px-8 font-bold flex items-center justify-center gap-2 group hover:scale-105 transition-transform w-full sm:w-auto shadow-md cursor-pointer"

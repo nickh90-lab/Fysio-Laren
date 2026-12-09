@@ -28,7 +28,7 @@ export default function OpeningHeroSelector() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-10 items-center lg:items-start w-full sm:w-auto">
               <a 
-                href="https://fysio-laren.uwpraktijkonline.nl" 
+                href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-accent/90 transition-all flex items-center justify-center shadow-lg hover:shadow-blue-accent/20 md:text-lg cursor-pointer"
@@ -87,7 +87,7 @@ export default function OpeningHeroSelector() {
 
           <div className="flex flex-col sm:flex-row gap-4 mt-8 items-center lg:items-start w-full sm:w-auto">
             <a
-              href="https://fysio-laren.uwpraktijkonline.nl"
+              href="https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-accent/90 transition-all flex items-center justify-center shadow-lg hover:shadow-blue-accent/20 md:text-lg hover:scale-102 cursor-pointer"

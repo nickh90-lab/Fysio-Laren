@@ -15,7 +15,7 @@ import {
     Mail 
 } from "lucide-react";
 
-const BOOKING_URL = "https://fysio-laren.uwpraktijkonline.nl";
+const BOOKING_URL = "https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments";
 
 export default function AfspraakMakenClient() {
     return (

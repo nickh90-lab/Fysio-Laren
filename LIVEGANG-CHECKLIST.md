@@ -43,7 +43,7 @@ Voeg in het Netlify Dashboard (onder **Site configuration** > **Environment vari
   - **Telefoon**: 0573 - 21 50 58
 - **Actie 3**: Voeg de links toe:
   - Website: `https://www.fysio-laren.nl`
-  - Afsprakenlink: `https://fysio-laren.uwpraktijkonline.nl`
+  - Afsprakenlink: `https://afspraak-beta.uwzorgonline.nl/fysio-laren/appointments`
 - **Actie 4 (Reviews)**: Vraag de eerste tevreden patiënten direct om een korte Google review. Dit zorgt voor een snelle stijging in Google Maps.
 
 ---
