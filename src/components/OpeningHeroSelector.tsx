@@ -9,7 +9,7 @@ import Link from "next/link";
    Zet IS_OPENING_HERO op `false` om direct terug te keren naar de
    originele homepage ("Samen werken aan uw gezondheid").
    ========================================================================= */
-export const IS_OPENING_HERO = true;
+export const IS_OPENING_HERO = false;
 
 export default function OpeningHeroSelector() {
   // 1. ORIGINELE VERSIE (Voor later / standaardsituatie)

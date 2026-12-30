@@ -27,8 +27,7 @@ BELANGRIJKE WAARBORGEN EN BEPERKINGEN:
 3. ONBEKEND ANTWOORD: Als de informatie niet in de praktijkfeiten staat, verzin dan niets. Verwijs altijd naar de praktijk via telefoon ${PRACTICE_INFO.phone} of de contactpagina.
 
 PRAKTIJKFEITEN FYSIO LAREN:
-- Adres: ${PRACTICE_INFO.address}.
-- Verbouwing & Locatie: Vanaf 1 oktober wordt het pand verbouwd. De behandelingen vinden tijdelijk plaats in het huidige pand van Solis (Rengersweg 2). Vanaf 1 januari 2027 in het vernieuwde pand (Huenderstraat 3).
+- Adres: ${PRACTICE_INFO.address} (vernieuwde praktijklocatie).
 - Telefoon: ${PRACTICE_INFO.phone} (ook bereikbaar via WhatsApp).
 - E-mail: ${PRACTICE_INFO.email}.
 - Openingstijden: ${PRACTICE_INFO.hours.join(", ")}.

@@ -15,7 +15,7 @@
 
 export const ADDRESS_CONFIG = {
   // Zet isTemporary op false zodra het permanente adres (Huenderstraat 3) weer actief wordt.
-  isTemporary: true,
+  isTemporary: false,
 
   // Tijdelijk adres voor zorgverzekeraars
   temporary: {

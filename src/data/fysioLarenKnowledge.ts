@@ -10,9 +10,8 @@ export interface KnowledgeTopic {
 
 // Centrale contact- en praktijkgegevens
 export const PRACTICE_INFO = {
-  // Tijdelijk adres voor zorgverzekeraars (Permanent: Huenderstraat 3, 7245 BG Laren, Gld)
-  address: "Rengersweg 2, 7245 AC Laren, Gld",
-  temporaryAddressNote: "Let op: Vanaf 1 oktober wordt ons pand aan de Huenderstraat verbouwd. Wij behandelen tijdelijk in het huidige pand van Solis (Rengersweg 2). Vanaf 1 januari 2027 verwelkomen we u in ons compleet vernieuwde pand aan de Huenderstraat 3!",
+  address: "Huenderstraat 3, 7245 BG Laren, Gld",
+  temporaryAddressNote: "Wij zijn gevestigd in ons vernieuwde pand aan de Huenderstraat 3 in Laren.",
   phone: "0573 - 21 50 58",
   whatsapp: "0573 - 21 50 58",
   phoneNotice: "U kunt ons rechtstreeks bereiken op 0573 - 21 50 58 (telefonisch of via WhatsApp) of via ons contactformulier op de website.",
@@ -98,13 +97,10 @@ We hebben dus ook ruime behandelmogelijkheden in de avonduren op maandag, dinsda
   },
   {
     id: "locatie_verbouwing",
-    keywords: ["adres", "locatie", "waar", "gevestigd", "pand", "huenderstraat", "verbouwing", "solis", "tijdelijk", "parkeren", "parkeerplaats"],
-    intentPatterns: [/waar.*zitten/i, /waar.*gevestigd/i, /wat is.*adres/i, /verbouwing/i, /solis/i, /route/i, /parkeer/i],
-    title: "Locatie & Verbouwing",
-    answer: `Wij zijn gevestigd aan de Rengersweg 2 in Laren, Gld. Er is voldoende gratis parkeergelegenheid en de praktijk is drempelvrij toegankelijk.
-
-Belangrijk i.v.m. de verbouwing:
-Vanaf 1 oktober wordt ons pand verbouwd. Tijdens de verbouwing behandelen wij tijdelijk in het huidige pand van Solis (aan de Rengersweg 2). Vanaf 1 januari 2027 starten we in ons compleet vernieuwde pand aan de Huenderstraat 3!`,
+    keywords: ["adres", "locatie", "waar", "gevestigd", "pand", "huenderstraat", "parkeren", "parkeerplaats", "route"],
+    intentPatterns: [/waar.*zitten/i, /waar.*gevestigd/i, /wat is.*adres/i, /route/i, /parkeer/i],
+    title: "Locatie & Bereikbaarheid",
+    answer: `Wij zijn gevestigd in ons vernieuwde pand aan de Huenderstraat 3 in Laren, Gld. Er is voldoende gratis parkeergelegenheid en de praktijk is drempelvrij toegankelijk.`,
     quickLinks: [
       { label: "Over onze praktijk", href: "/de-praktijk" },
       { label: "Route & Contact", href: "/contact" }
@@ -122,7 +118,7 @@ Vanaf 1 oktober wordt ons pand verbouwd. Tijdens de verbouwing behandelen wij ti
 • E-mail: info@fysio-laren.nl
 • Contactformulier: direct via onze website.
 
-Onze praktijk aan de Rengersweg 2 is geopend. Vanaf 1 januari 2027 verwelkomen we u aan de Huenderstraat 3!`,
+Onze praktijk aan de Huenderstraat 3 in Laren is geopend!`,
     quickLinks: [
       { label: "WhatsApp sturen", href: "https://wa.me/31573215058" },
       { label: "Naar contactformulier", href: "/contact" },

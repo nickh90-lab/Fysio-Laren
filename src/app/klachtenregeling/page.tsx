@@ -62,9 +62,8 @@ export default function Klachtenregeling() {
                         <div>
                             <p className="font-bold text-foreground mb-1">Bezoekadres</p>
                             <p>Fysio Laren</p>
-                            {/* Tijdelijk adres voor zorgverzekeraars (Permanent: Huenderstraat 3, 7245 BG Laren) */}
-                            <p>Rengersweg 2</p>
-                            <p>7245 AC Laren, Gld</p>
+                            <p>Huenderstraat 3</p>
+                            <p>7245 BG Laren, Gld</p>
                         </div>
                         <div>
                             <p className="font-bold text-foreground mb-1">Bereikbaarheid</p>

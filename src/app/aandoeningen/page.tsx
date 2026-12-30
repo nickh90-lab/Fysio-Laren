@@ -16,10 +16,9 @@ export default function AandoeningenPage() {
         "telephone": "+31573215058",
         "address": {
             "@type": "PostalAddress",
-            // Tijdelijk adres voor zorgverzekeraars (Permanent: Huenderstraat 3, 7245 BG Laren)
-            "streetAddress": "Rengersweg 2",
+            "streetAddress": "Huenderstraat 3",
             "addressLocality": "Laren",
-            "postalCode": "7245 AC",
+            "postalCode": "7245 BG",
             "addressCountry": "NL"
         },
         "medicalSpecialty": [
