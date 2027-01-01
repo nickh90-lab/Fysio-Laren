@@ -33,7 +33,7 @@ const PALETTE = [
   "#FFFFFF", // Helder wit
 ];
 
-const STORAGE_KEY = "fysio_laren_opening_confetti_seen";
+const STORAGE_KEY = "fysio_laren_huenderstraat_confetti_seen";
 
 export default function OpeningConfetti() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);

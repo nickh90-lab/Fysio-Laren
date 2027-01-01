@@ -9,7 +9,7 @@ import Link from "next/link";
    Zet IS_OPENING_HERO op `false` om direct terug te keren naar de
    originele homepage ("Samen werken aan uw gezondheid").
    ========================================================================= */
-export const IS_OPENING_HERO = false;
+export const IS_OPENING_HERO = true;
 
 export default function OpeningHeroSelector() {
   // 1. ORIGINELE VERSIE (Voor later / standaardsituatie)
@@ -68,17 +68,12 @@ export default function OpeningHeroSelector() {
         {/* Linkerzijde - Rustige en stijlvolle openingstekst */}
         <div className="w-full lg:w-1/2 flex flex-col justify-center text-center lg:text-left items-center lg:items-start z-10">
           
-          {/* Subtiel openingslabel voor rustige hiërarchie */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blue-accent/10 text-blue-accent tracking-wide mb-4">
-            Hoera, we zijn gestart!
-          </div>
-
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-[1.15] tracking-tight">
             Welkom bij <span className="text-blue-accent">Fysio Laren</span>
           </h1>
 
           <p className="text-foreground/75 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl">
-            Wij zijn officieel geopend en heten u van harte welkom op onze praktijklocatie aan de Rengersweg 2 in Laren. Vanaf 1 januari 2027 verhuizen wij naar ons compleet vernieuwde pand aan de Huenderstraat 3.
+            Vanaf 4 januari zijn jullie welkom op onze nieuwe locatie aan de Huenderstraat 3 in Laren!
           </p>
 
           <p className="text-foreground/75 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl mt-4">

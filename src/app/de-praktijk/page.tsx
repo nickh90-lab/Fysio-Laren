@@ -19,7 +19,7 @@ export default function DePraktijk() {
                     <div className="flex flex-col gap-16 md:gap-20">
                         {/* Block 1: Exterior / Impression */}
                         <div className="bg-white rounded-[3rem] p-8 md:p-12 shadow-sm border border-foreground/5 flex flex-col md:flex-row items-center gap-12 lg:gap-20">
-                            <div className="w-full md:w-1/2 relative aspect-square rounded-[2rem] overflow-hidden shadow-lg border border-foreground/5">
+                            <div className="w-full md:w-1/2 relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-lg border border-foreground/5">
                                 <Image src="/images/pand-huenderstraat.jpg" alt="Pand Huenderstraat Fysio Laren" fill className="object-cover" />
                             </div>
                             <div className="w-full md:w-1/2">
